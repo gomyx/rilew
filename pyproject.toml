@@ -1,0 +1,4 @@
+[project]
+name = "rilew"
+version = "0.1.0"
+description = "rilew - pem split for TLS certificates, in Python"
